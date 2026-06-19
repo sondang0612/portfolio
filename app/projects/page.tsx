@@ -1,13 +1,13 @@
-import type { Metadata } from "next"
-import { projects, personalInfo } from "@/data/resume"
-import AnimatedSection from "@/components/AnimatedSection"
-import ProjectCard from "@/components/ProjectCard"
-import SectionHeader from "@/components/SectionHeader"
+import type { Metadata } from "next";
+import { projects, personalInfo } from "@/data/resume";
+import AnimatedSection from "@/components/AnimatedSection";
+import ProjectCard from "@/components/ProjectCard";
+import SectionHeader from "@/components/SectionHeader";
 
 export const metadata: Metadata = {
   title: "Projects",
   description: `Selected projects built by ${personalInfo.name}, a ${personalInfo.title}.`,
-}
+};
 
 export default function ProjectsPage() {
   return (
@@ -19,7 +19,7 @@ export default function ProjectsPage() {
         />
       </AnimatedSection>
 
-      <div className="grid sm:grid-cols-2 gap-5">
+      <div className="grid sm:grid-cols-3 gap-5">
         {projects.map((project, i) => (
           <AnimatedSection key={project.id} delay={i * 0.08}>
             <ProjectCard project={project} />
@@ -27,5 +27,5 @@ export default function ProjectsPage() {
         ))}
       </div>
     </div>
-  )
+  );
 }

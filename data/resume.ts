@@ -134,12 +134,14 @@ export interface Project {
   highlights: string[];
   github: string | null;
   live: string | null;
+  image?: string;
 }
 
 export const projects: Project[] = [
   {
     id: "sponsports",
     name: "SponSports",
+    image: "/aiodds.jpg",
     description:
       "A sports sponsorship marketplace connecting brands with athletes and organizations. Features real-time analytics dashboards, automated contract management, and campaign ROI tracking.",
     tech: [
@@ -164,6 +166,7 @@ export const projects: Project[] = [
   {
     id: "aiscore",
     name: "AiScore",
+    image: "/aiscore.jpg",
     description:
       "A comprehensive sports platform providing live scores, match statistics, league standings, fixtures, and real-time updates across multiple sports including football, basketball, tennis, and esports.",
     tech: [
@@ -188,6 +191,7 @@ export const projects: Project[] = [
   {
     id: "hrforte",
     name: "HRFORTE",
+    image: "/hrforte.jpg",
     description:
       "A comprehensive HR management system covering employee onboarding, performance tracking, payroll automation, and attendance monitoring for mid-to-large enterprises.",
     tech: [
@@ -212,6 +216,7 @@ export const projects: Project[] = [
   {
     id: "double-fish",
     name: "Double Fish",
+    image: "/doublefish.jpg",
     description:
       "An e-commerce and inventory management platform for seafood products, with real-time stock tracking, supplier management, and order fulfillment workflows.",
     tech: [
@@ -236,6 +241,7 @@ export const projects: Project[] = [
   {
     id: "vbwf",
     name: "Vietnam Bodybuilding and Weightlifting Federation",
+    image: "/vbwf.jpg",
     description:
       "The official website of the Vietnam Bodybuilding and Weightlifting Federation (VBWF), providing information about national competitions, athlete rankings, federation news, events, and organizational activities.",
     tech: ["Next.js", "TypeScript", "PostgreSQL", "CI/CD", "Vercel"],
@@ -251,6 +257,7 @@ export const projects: Project[] = [
   {
     id: "muha-app",
     name: "MUHA",
+    image: "/muha.png",
     description:
       "A digital platform for creative professionals to showcase portfolios, connect with clients, and manage freelance projects end-to-end with real-time messaging.",
     tech: ["React Native", "ExpressJS", "PostgreSQL", "MongoDB", "CI/CD"],

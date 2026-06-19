@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    remotePatterns: [
+      // Add entries here when project.image uses an external URL, e.g.:
+      // { protocol: "https", hostname: "cdn.example.com" },
+    ],
+  },
 };
 
 export default nextConfig;
