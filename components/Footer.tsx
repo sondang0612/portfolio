@@ -1,10 +1,10 @@
-import Link from "next/link"
-import { Mail } from "lucide-react"
-import GithubIcon from "@/components/icons/GithubIcon"
-import LinkedinIcon from "@/components/icons/LinkedinIcon"
-import { personalInfo } from "@/data/resume"
+import Link from "next/link";
+import { Mail } from "lucide-react";
+import GithubIcon from "@/components/icons/GithubIcon";
+import LinkedinIcon from "@/components/icons/LinkedinIcon";
+import { personalInfo } from "@/data/resume";
 
-const navLinks = ["About", "Experience", "Projects", "Skills", "Contact"]
+const navLinks = ["About", "Experience", "Projects", "Skills", "Contact"];
 
 export default function Footer() {
   return (
@@ -40,8 +40,9 @@ export default function Footer() {
               <LinkedinIcon size={18} />
             </a>
             <a
-              href={`mailto:${personalInfo.email}`}
+              href={`https://mail.google.com/mail/u/0/?fs=1&to=${personalInfo.email}&su=Portfolio%20Inquiry&body=Hi%20Son,%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20potential%20opportunity.%0A%0APlease%20let%20me%20know%20when%20you%20are%20available.%0A%0ABest%20regards,&tf=cm`}
               aria-label="Email"
+              target="_blank"
               className="text-zinc-400 dark:text-zinc-600 hover:text-zinc-900 dark:hover:text-white transition-colors"
             >
               <Mail size={18} />
@@ -51,7 +52,8 @@ export default function Footer() {
 
         <div className="mt-8 pt-8 border-t border-zinc-100 dark:border-zinc-900 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-zinc-400 dark:text-zinc-600">
-            &copy; {new Date().getFullYear()} {personalInfo.name}. All rights reserved.
+            &copy; {new Date().getFullYear()} {personalInfo.name}. All rights
+            reserved.
           </p>
           <nav aria-label="Footer navigation">
             <ul className="flex items-center gap-5">
@@ -70,5 +72,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-  )
+  );
 }

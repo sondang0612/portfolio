@@ -1,17 +1,16 @@
-"use client"
+"use client";
 
-import { motion } from "framer-motion"
-import Link from "next/link"
-import { Mail, Download, ChevronDown } from "lucide-react"
-import GithubIcon from "@/components/icons/GithubIcon"
-import LinkedinIcon from "@/components/icons/LinkedinIcon"
-import { personalInfo } from "@/data/resume"
+import { motion } from "framer-motion";
+import { Mail, Download, ChevronDown } from "lucide-react";
+import GithubIcon from "@/components/icons/GithubIcon";
+import LinkedinIcon from "@/components/icons/LinkedinIcon";
+import { personalInfo } from "@/data/resume";
 
 const fadeUp = (delay = 0) => ({
   initial: { opacity: 0, y: 20 },
   animate: { opacity: 1, y: 0 },
   transition: { duration: 0.6, delay, ease: "easeOut" as const },
-})
+});
 
 export default function Hero() {
   return (
@@ -104,13 +103,15 @@ export default function Hero() {
             <GithubIcon size={15} />
             GitHub
           </a>
-          <Link
-            href="/contact"
+          <a
+            href={`https://mail.google.com/mail/u/0/?fs=1&to=${personalInfo.email}&su=Portfolio%20Inquiry&body=Hi%20Son,%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20potential%20opportunity.%0A%0APlease%20let%20me%20know%20when%20you%20are%20available.%0A%0ABest%20regards,&tf=cm`}
+            aria-label="Send email to Dang Hoang Son"
+            target="_blank"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-zinc-200 dark:border-zinc-800 text-sm font-medium text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors"
           >
             <Mail size={15} />
             Contact Me
-          </Link>
+          </a>
         </motion.div>
 
         {/* Scroll hint */}
@@ -130,5 +131,5 @@ export default function Hero() {
         </motion.div>
       </div>
     </section>
-  )
+  );
 }

@@ -25,8 +25,8 @@ const contactItems: ContactItem[] = [
     icon: Mail,
     label: "Email",
     value: personalInfo.email,
-    href: `mailto:${personalInfo.email}`,
-    external: false,
+    href: `https://mail.google.com/mail/u/0/?fs=1&to=${personalInfo.email}&su=Portfolio%20Inquiry&body=Hi%20Son,%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20potential%20opportunity.%0A%0APlease%20let%20me%20know%20when%20you%20are%20available.%0A%0ABest%20regards,&tf=cm`,
+    external: true,
   },
   {
     icon: LinkedinIcon,
@@ -99,8 +99,9 @@ export default function ContactPage() {
             — my inbox is always open.
           </p>
           <a
-            href={`mailto:${personalInfo.email}`}
+            href={`https://mail.google.com/mail/u/0/?fs=1&to=${personalInfo.email}&su=Portfolio%20Inquiry&body=Hi%20Son,%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20potential%20opportunity.%0A%0APlease%20let%20me%20know%20when%20you%20are%20available.%0A%0ABest%20regards,&tf=cm`}
             className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-sm font-medium hover:bg-zinc-700 dark:hover:bg-zinc-200 transition-colors"
+            target="_blank"
           >
             <Mail size={15} />
             Send an Email
