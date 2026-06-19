@@ -260,7 +260,14 @@ export const projects: Project[] = [
     image: "/muha.png",
     description:
       "A digital platform for creative professionals to showcase portfolios, connect with clients, and manage freelance projects end-to-end with real-time messaging.",
-    tech: ["React Native", "ExpressJS", "PostgreSQL", "MongoDB", "CI/CD"],
+    tech: [
+      "React Native",
+      "ExpressJS",
+      "PostgreSQL",
+      "MongoDB",
+      "CI/CD",
+      "Matbao",
+    ],
     highlights: [
       "Cross-platform mobile app",
       "Real-time messaging",
