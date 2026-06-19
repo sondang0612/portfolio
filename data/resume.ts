@@ -35,11 +35,13 @@ export const experiences: Experience[] = [
       "Architected and developed a scalable sports analytics platform using Next.js and NestJS",
       "Designed microservices with RabbitMQ for real-time sports odds ingestion and processing",
       "Implemented Redis caching strategies to handle high-traffic read operations",
+      "Deployed and maintained applications on AWS using EC2, S3, CloudFront and Route 53",
       "Led technical code reviews and mentored junior developers",
     ],
     achievements: [
       "Reduced average API response time by 40% through Redis caching",
       "Built real-time odds aggregation system supporting 10,000+ concurrent users",
+      "Automated deployment workflows and improved system reliability on AWS infrastructure",
     ],
     tech: [
       "Next.js",
@@ -62,10 +64,12 @@ export const experiences: Experience[] = [
       "Developed RESTful APIs and GraphQL services backed by NestJS",
       "Collaborated with designers and product managers on feature development",
       "Implemented CI/CD pipelines with GitHub Actions and containerized with Docker",
+      "Deployed and maintained applications on AWS using EC2, S3, CloudFront and Route 53",
     ],
     achievements: [
       "Delivered 3 major product features ahead of schedule",
       "Improved frontend bundle performance by 30% through code splitting and lazy loading",
+      "Enhanced application availability and scalability through AWS-based deployment architecture",
     ],
     tech: [
       "React",
@@ -80,7 +84,7 @@ export const experiences: Experience[] = [
   {
     id: "doublefish",
     company: "Double Fish",
-    position: "Frontend Developer",
+    position: "Fullstack Developer",
     period: "2023 – 2024",
     location: "Ho Chi Minh City, Vietnam",
     responsibilities: [
@@ -105,7 +109,7 @@ export const experiences: Experience[] = [
   {
     id: "muha",
     company: "MUHA Technology",
-    position: "Junior Web Developer",
+    position: "Fullstack Developer",
     period: "2021 – 2023",
     location: "Ho Chi Minh City, Vietnam",
     responsibilities: [
